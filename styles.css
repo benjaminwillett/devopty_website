@@ -77,7 +77,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 .section { padding: 88px 0; }
 .section.band { background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.012)); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .section-head { max-width: 720px; margin-bottom: 40px; }
-.section-head h2, .netopty-grid h2, .about-grid h2, .contact-panel h2 { font-size: clamp(28px, 3.3vw, 40px); }
+.section-head h2, .netdoco-grid h2, .about-grid h2, .contact-panel h2 { font-size: clamp(28px, 3.3vw, 40px); }
 .section-head p:not(.kicker) { color: var(--text-2); font-size: 18px; margin-top: 14px; }
 .card { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; }
 .tag { display: inline-block; font: 600 11.5px/1.2 var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
@@ -109,8 +109,8 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 .service-grid p { color: var(--text-2); font-size: 16px; }
 .icon { width: 44px; height: 44px; padding: 10px; border-radius: 12px; background: rgba(159, 239, 0, 0.1); border: 1px solid rgba(159, 239, 0, 0.25); fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
-/* ---------- Netopty ---------- */
-.netopty-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: 56px; align-items: center; }
+/* ---------- NetDoco ---------- */
+.netdoco-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: 56px; align-items: center; }
 .ticks { margin-top: 24px; display: grid; gap: 12px; }
 .ticks li { position: relative; padding-left: 30px; color: var(--text); font-size: 16.5px; }
 .ticks li::before { content: ""; position: absolute; left: 2px; top: 7px; width: 14px; height: 8px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
@@ -230,7 +230,7 @@ html.booking-open { overflow: hidden; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1040px) {
-  .hero-grid, .netopty-grid, .about-grid, .contact-panel { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .hero-grid, .netdoco-grid, .about-grid, .contact-panel { grid-template-columns: minmax(0, 1fr); gap: 40px; }
   .service-grid, .library-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .showcase { grid-template-columns: minmax(0, 1fr); }
   .report-stack { margin-left: 0; }
